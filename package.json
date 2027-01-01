@@ -1,0 +1,22 @@
+{
+  "name": "ecommerce-project",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Small React storefront: product grid from a JSON dataset, cart with quantity controls, and a local checkout flow.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  }
+}
